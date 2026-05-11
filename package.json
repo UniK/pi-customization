@@ -1,0 +1,8 @@
+{
+	"name": "pi-customization",
+	"private": true,
+	"keywords": ["pi-package"],
+	"pi": {
+		"extensions": ["./extensions/pi-exit/index.ts"]
+	}
+}

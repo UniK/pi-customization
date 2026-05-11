@@ -1,0 +1,26 @@
+{
+	"name": "@unik/pi-exit",
+	"publishConfig": {
+		"access": "public"
+	},
+	"version": "0.1.0",
+	"description": "Pi extension that adds the /exit slash command.",
+	"license": "Apache-2.0",
+	"keywords": ["pi-package"],
+	"files": ["index.ts", "README.md"],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/UniK/pi-customization.git",
+		"directory": "extensions/pi-exit"
+	},
+	"bugs": {
+		"url": "https://github.com/UniK/pi-customization/issues"
+	},
+	"homepage": "https://github.com/UniK/pi-customization/tree/main/extensions/pi-exit#readme",
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*"
+	},
+	"pi": {
+		"extensions": ["./index.ts"]
+	}
+}

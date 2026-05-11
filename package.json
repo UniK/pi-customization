@@ -1,0 +1,9 @@
+{
+	"name": "pi-customization",
+	"private": true,
+	"keywords": ["pi-package"],
+	"pi": {
+		"extensions": ["./extensions/*/index.ts"],
+		"themes": ["./themes/*.json"]
+	}
+}
